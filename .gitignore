@@ -1,0 +1,7 @@
+node_modules
+.tanstack
+.nitro
+.output
+dist
+.alchemy
+!src/env.d.ts
